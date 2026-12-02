@@ -2,8 +2,17 @@
  "data": {
   "kind": "kamerad-versionen",
   "kanal": "alle",
-  "stand": "2026-12-02T21:38:12",
-  "versionen": []
+  "stand": "2026-12-02T21:56:31",
+  "versionen": [
+   {
+    "version": "0.87.2",
+    "datei": "kamerad-update-0.87.2.kupe",
+    "sha256": "80f93ea36560cda660b498e0ef33dc5a215e9a344137721e9153912d68887eb2",
+    "groesse": 7667074,
+    "datum": "2026-12-02T21:38:12",
+    "freigegeben": "2026-12-02T21:56:31"
+   }
+  ]
  },
- "signature": "59ZiGRvLutoZ41ihTvu7umLw-RB_K4JIUh_GWD9CmAcwX7_rRb1dtRhvn8rfYueuMeVUOF3ZveS6Oz7VI3TPCw"
+ "signature": "v-RxzE4rJJ1Lnap-nGpqdcj0Cl9D5qL8_8ybIjnaY3i-BojOdsKks-6a-uUA0LJQO0x0o4t7iRsjjCpA7wjRBQ"
 }
