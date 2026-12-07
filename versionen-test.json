@@ -2,7 +2,7 @@
  "data": {
   "kind": "kamerad-versionen",
   "kanal": "test",
-  "stand": "2026-12-04T11:37:05",
+  "stand": "2026-12-07T17:00:58",
   "versionen": [
    {
     "version": "0.87.7",
@@ -17,8 +17,16 @@
     "sha256": "ca3678ea27d0e9ee37a0743ff6e1f67251a7ffb9f37febba6f7c1f7a59bbe1fc",
     "groesse": 7690457,
     "datum": "2026-12-04T11:37:05"
+   },
+   {
+    "version": "0.92.2",
+    "datei": "kamerad-update-0.92.2-windows-amd64.kupe",
+    "sha256": "ed6fb4814fe1a8eb9d99ebcb3afc5a0f95cd6b11424793744ecbd5e20a1e65a7",
+    "groesse": 13294127,
+    "datum": "2026-12-07T17:00:58",
+    "plattform": "windows-amd64"
    }
   ]
  },
- "signature": "uHb30QInXSzctMP5UINOWaiN3DtcpWZbm28oe4LbAapwHY5XPCK-KvFeFYhQWN70fn7spfWe2Fas9U6bEVUmCg"
+ "signature": "-kVIX_mIuvmivlUzq1iIj5WL7lT3sbmDqwiTmtZe2F7qGs7zVS32mXX8ymgdlvrDpwn08OvairIBnTqwY1z6Ag"
 }
