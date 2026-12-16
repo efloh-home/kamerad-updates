@@ -2,7 +2,7 @@
  "data": {
   "kind": "kamerad-versionen",
   "kanal": "test",
-  "stand": "2026-12-16T22:12:48",
+  "stand": "2026-12-16T22:14:35",
   "versionen": [
    {
     "version": "0.87.7",
@@ -129,24 +129,8 @@
     "groesse": 13551231,
     "datum": "2026-12-15T19:54:01",
     "plattform": "windows-amd64"
-   },
-   {
-    "version": "0.99.0",
-    "datei": "kamerad-update-0.99.0-linux-amd64.kupe",
-    "sha256": "147c1c2a3d26280a0f632ad347b08ddb699c539b2dd2ca49a602c6cc9d53d0c6",
-    "groesse": 17202048,
-    "datum": "2026-12-16T22:12:47",
-    "plattform": "linux-amd64"
-   },
-   {
-    "version": "0.99.0",
-    "datei": "kamerad-update-0.99.0-windows-amd64.kupe",
-    "sha256": "e26239bab09ba51b30f38a197357b87f7b93be952d0fafb82527c8c2c1f17b38",
-    "groesse": 13665080,
-    "datum": "2026-12-16T22:12:48",
-    "plattform": "windows-amd64"
    }
   ]
  },
- "signature": "TR3JCaDxeibn01GCBb8bxskFDxSxHbDQ9gWsUWdKJM6zWcA3kc-qJeSWE1kvO_q8l5EDSzRmE4v9AoBQwrYBCQ"
+ "signature": "4CCMzzlPwnbVxFKlgwgcEcxyY_MmRCWoy25frOHnSRZSljk_kl5nHREXQ1_pLjRnEYB3t5yOOK5se-ncWJcpAQ"
 }
