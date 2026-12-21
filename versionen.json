@@ -2,7 +2,7 @@
  "data": {
   "kind": "kamerad-versionen",
   "kanal": "alle",
-  "stand": "2026-12-16T22:14:35",
+  "stand": "2026-12-21T11:06:36",
   "versionen": [
    {
     "version": "0.87.2",
@@ -50,5 +50,5 @@
    }
   ]
  },
- "signature": "9e3gkaPWQaI6LTY9qGIF-KpgX3pnvcFKvGhdsZNXrBfyA8A8-UgdgbVZ1E5qdhhOSiiRi36GapIVCez5EWtRCA"
+ "signature": "ahzAuboiD09WDOg_DMDlrp-VCe8IFPyuaLVm1oYq_9bRDo5cW38Z0YY7XbWAAZcaETrUzAeEg1EF5VGvwwbGCg"
 }
