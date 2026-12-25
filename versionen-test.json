@@ -2,24 +2,8 @@
  "data": {
   "kind": "kamerad-versionen",
   "kanal": "test",
-  "stand": "2026-12-24T14:29:22",
+  "stand": "2026-12-25T17:22:28",
   "versionen": [
-   {
-    "version": "0.92.2",
-    "datei": "kamerad-update-0.92.2-linux-amd64.kupe",
-    "sha256": "872cd2e28f3cdf316b6817ac6d0feccd3274122436e535e6e9cda9b9165b99b4",
-    "groesse": 16708846,
-    "datum": "2026-12-08T14:12:36",
-    "plattform": "linux-amd64"
-   },
-   {
-    "version": "0.92.2",
-    "datei": "kamerad-update-0.92.2-windows-amd64.kupe",
-    "sha256": "50de11e8619a760e2133fefb85b14b4920dd5f10b12561381dcbe7c7b03fe11f",
-    "groesse": 13294127,
-    "datum": "2026-12-08T14:12:37",
-    "plattform": "windows-amd64"
-   },
    {
     "version": "0.92.3",
     "datei": "kamerad-update-0.92.3-linux-amd64.kupe",
@@ -163,8 +147,24 @@
     "groesse": 13813587,
     "datum": "2026-12-24T14:29:22",
     "plattform": "windows-amd64"
+   },
+   {
+    "version": "0.119.0",
+    "datei": "kamerad-update-0.119.0-linux-amd64.kupe",
+    "sha256": "1ef0f5ed82df005d8cc1d2f28aaddb7a149fb22d2b55de1cedac52fb62cad90a",
+    "groesse": 17909669,
+    "datum": "2026-12-25T17:22:27",
+    "plattform": "linux-amd64"
+   },
+   {
+    "version": "0.119.0",
+    "datei": "kamerad-update-0.119.0-windows-amd64.kupe",
+    "sha256": "52035d973ab5689ae1b4c028841b96c90d037f0247c61ad6498d4f418cf61c76",
+    "groesse": 14153269,
+    "datum": "2026-12-25T17:22:28",
+    "plattform": "windows-amd64"
    }
   ]
  },
- "signature": "heYFP54726Celur885piZZ39s91nnWC7YVXgDd3tw_CNvtoixFwWL49c_0ClvZITUM8iPsbzhczWhR4i2r6VDg"
+ "signature": "VciXe6bUQ8CqUGzGwwhsCfqY4hV2OAO4q-S0X51AxG3PaSO7V7OxbQQCDKZilmTOVr6rE_btapN8ZgkRALRMBQ"
 }
